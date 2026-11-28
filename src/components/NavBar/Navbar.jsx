@@ -18,7 +18,7 @@ const menuItems = [
 
     ],
   },
-  { label: "Important Dates", href: "/willbe-soon" },
+  { label: "Important Dates", href: "/important-dates" },
   {
     label: "Committees",
     hasDropdown: true,
@@ -30,7 +30,7 @@ const menuItems = [
   },
 
   { label: "Registration", href: "/willbe-soon" },
-  { label: "Publication", href: "/willbe-soon" },
+  { label: "Publication", href: "/publication" },
   { label: "Keynote Sessions", href: "/keynote-sessions" },
   {
     label: "Gallery",
