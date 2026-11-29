@@ -14,9 +14,9 @@
   <url>
     <loc>https://csjmu-icscis2027.vercel.app/important-dates</loc>
   </url>
-  <url>
+  <!-- <url>
     <loc>https://csjmu-icscis2027.vercel.app/registration</loc>
-  </url>
+  </url> -->
   <url>
     <loc>https://csjmu-icscis2027.vercel.app/publication</loc>
   </url>
@@ -53,8 +53,8 @@
   <url>
     <loc>https://csjmu-icscis2027.vercel.app/kanpur</loc>
   </url>
-  <url>
+  <!-- <url>
     <loc>https://csjmu-icscis2027.vercel.app/gallery</loc>
-  </url>
+  </url> -->
 
 </urlset>

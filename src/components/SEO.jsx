@@ -36,11 +36,11 @@ const pageSEO = {
       "Find author information and instructions for preparing and submitting research papers to ICSCIS 2027.",
   },
 
-  "/registration": {
-    title: "Conference Registration | ICSCIS 2027 | CSJMU Kanpur",
-    description:
-      "Find registration information and participation details for the 2nd International Conference on Sustainable Computing and Intelligent Systems.",
-  },
+  // "/registration": {
+  //   title: "Conference Registration | ICSCIS 2027 | CSJMU Kanpur",
+  //   description:
+  //     "Find registration information and participation details for the 2nd International Conference on Sustainable Computing and Intelligent Systems.",
+  // },
 
   "/publication": {
     title: "Publication Details | ICSCIS 2027 | CSJMU Kanpur",
@@ -114,11 +114,11 @@ const pageSEO = {
       "Explore Kanpur, the host city of ICSCIS 2027, and find information about places around Chhatrapati Shahu Ji Maharaj University.",
   },
 
-  "/gallery": {
-    title: "Conference Gallery | ICSCIS 2027 | CSJMU Kanpur",
-    description:
-      "View photographs and highlights from the International Conference on Sustainable Computing and Intelligent Systems.",
-  },
+  // "/gallery": {
+  //   title: "Conference Gallery | ICSCIS 2027 | CSJMU Kanpur",
+  //   description:
+  //     "View photographs and highlights from the International Conference on Sustainable Computing and Intelligent Systems.",
+  // },
 
   "/contact-us": {
     title: "Contact Us | ICSCIS 2027 | CSJMU Kanpur",
