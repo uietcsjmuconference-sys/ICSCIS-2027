@@ -131,6 +131,11 @@ const pageSEO = {
     description:
       "Information about the Microsoft Conference Management Toolkit acknowledgement for ICSCIS 2027.",
   },
+
+  "/willbe-soon": {
+    title: "Coming Soon | ICSCIS 2027",
+    description: "More information about ICSCIS 2027 will be available soon.",
+  },
 };
 
 const noIndexPaths = ["/download", "/willbe-soon"];
