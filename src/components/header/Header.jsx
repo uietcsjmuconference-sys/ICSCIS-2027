@@ -122,7 +122,7 @@ const Header = () => {
               SCITEPRESS Approved Conference (Indexed in Scopus**, dblp and many more)
             </div> */}
           </div>
-          {/* <Submitpaper /> */}
+          <Submitpaper />
         </div>
       </div>
     </header>
