@@ -123,6 +123,9 @@ const Header = () => {
             </div> */}
           </div>
           <Submitpaper />
+          <marquee>
+            helpline: <a className="text-blue-600 underline" href="mailto:icsics2027@csjmu.ac.in">icsics2027@csjmu.ac.in</a>
+          </marquee>
         </div>
       </div>
     </header>
