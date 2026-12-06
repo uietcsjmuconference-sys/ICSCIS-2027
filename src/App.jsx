@@ -137,20 +137,20 @@ function App() {
         <Route path="/call-for-papers" element={<CallForPaper />} />
         <Route path="/important-dates" element={<Impdate />} />
         <Route path="/author-info" element={<AuthorInfo />} />
-        <Route path="/registration" element={<Registration />} />
+        <Route path="/registration" element={<Willbesoon />} />
         <Route path="/publication" element={<Publication />} />
         <Route path="/speakers" element={<HomepageKeynotespeaker />} />
         <Route path="/keynote-sessions" element={<Willbesoon />} />
         {/* <Route path="/keynote-sessions-2025" element={<KeynoteSessions2025 />} /> */}
         <Route path="/call-for-reviewers" element={<CallForReviewers />} />
-        <Route path="/gallery" element={<Gallery2026 />} />
+        <Route path="/gallery" element={<Willbesoon />} />
         <Route path="/contact-us" element={<Contactus />} />
         <Route path="/submission-guidelines" element={<SubmissionGuideline />} />
         <Route path="/call-for-special-session" element={<CallForSpecialSession />} />
         <Route path="/call-for-sponsorship" element={<CallForSponsorship />} />
         <Route path="/kanpur" element={<InAndAroundKanpur />} />
         <Route path="/peer-review-policy" element={<PeerReviewPolicy />} />
-        <Route path="/download" element={<Download />} />
+        <Route path="/download" element={<Willbesoon />} />
         <Route path="/willbe-soon" element={<Willbesoon />} />
       
         <Route path="/cmt-acknowledgement" element={<CMTAcknowledgement />} />

@@ -29,25 +29,17 @@ const menuItems = [
     ],
   },
 
-  { label: "Registration", href: "/willbe-soon" },
+  { label: "Registration", href: "/registration" },
   { label: "Publication", href: "/publication" },
   { label: "Keynote Sessions", href: "/keynote-sessions" },
   {
     label: "Gallery",
-    href: "/willbe-soon",
-    // hasDropdown: true,
-    // subItems: [
-    //   { label: "Inaugural", href: "/gallery/inaugural" },
-    //   { label: "Valedictory", href: "/gallery/valedictory" },
-    //   { label: "Offline Session", href: "/gallery/offline-session" },
-    //   { label: "Online Session", href: "/gallery/online-session" },
-    //   { label: "Keynote Session", href: "/gallery/keynote-session" },
-    // ],
+    href: "/gallery",
   },
   { label: "Contact Us", href: "/contact-us" },
   { label: "In and Around Kanpur", href: "/kanpur" },
   { label: "CMT Acknowledgement", href: "/cmt-acknowledgement" },
-  { label: "Downloads", href: "/willbe-soon" },
+  { label: "Downloads", href: "/download" },
 ];
 
 export default function NavBar() {
