@@ -3,18 +3,12 @@ import React from "react";
 const contacts = [
   {
     sr: 1,
-    name: "Prof. Rabins Porwal",
-    email: "Rabins@csjmu.ac.in",
-    phone: "+91 936 988 4977",
-  },
-  {
-    sr: 2,
     name: "Prof. Deepak kumar Verma",
     email: "deepak@csjmu.ac.in",
     phone: "+91 98391 05362",
   },
   {
-    sr: 3,
+    sr: 2,
     name: "Dr. Ajeet Kumar Srivastava",
     email: "ajeet@csjmu.ac.in",
     phone: "+91 831 632 2800",

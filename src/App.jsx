@@ -140,7 +140,7 @@ function App() {
         <Route path="/registration" element={<Registration />} />
         <Route path="/publication" element={<Publication />} />
         <Route path="/speakers" element={<HomepageKeynotespeaker />} />
-        <Route path="/keynote-sessions" element={<KeynoteSessions />} />
+        <Route path="/keynote-sessions" element={<Willbesoon />} />
         {/* <Route path="/keynote-sessions-2025" element={<KeynoteSessions2025 />} /> */}
         <Route path="/call-for-reviewers" element={<CallForReviewers />} />
         <Route path="/gallery" element={<Gallery2026 />} />
