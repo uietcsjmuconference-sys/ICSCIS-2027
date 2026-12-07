@@ -177,7 +177,7 @@ const SteeringCommittee = () => {
             Convenor(s)
           </h2>
           <ul className="list-disc list-inside text-gray-700">
-            <li>Prof. Rabins Porwal</li>
+            {/* <li>Prof. Rabins Porwal</li> */}
             <li>Prof. Deepak kumar Verma</li>
             <li>Dr. Ajeet Kumar Srivastava</li>
           </ul>

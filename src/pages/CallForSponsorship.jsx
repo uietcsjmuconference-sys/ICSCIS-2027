@@ -201,9 +201,9 @@ const CallForSponsorship = () => {
                 ajeetsrivastava@csjmu.ac.in
               </a>
             </li>
-            <li>
+            {/* <li>
               Phone: Prof. Rabins Porwal +91 93698 84977, Prof. Deepak kumar Verma +91 9839105362, Dr. Ajeet Srivastava +91 93075 11919
-            </li>
+            </li> */}
           </ul>
 
           <p className="mb-2">
