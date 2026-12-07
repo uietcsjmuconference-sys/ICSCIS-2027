@@ -1,5 +1,5 @@
-import { useState, useEffect, useRef } from "react";
-import { BrowserRouter as Router, Routes, Route, BrowserRouter } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import "./App.css";
 import Navbar from "./components/NavBar/Navbar";
@@ -42,8 +42,7 @@ import SEO from "./components/SEO";
 
 function App() {
   const [isSticky, setIsSticky] = useState(false);
-  // const [isPosterOpen, setIsPosterOpen] = useState(true);
-  // const alertShown = useRef(false);
+  const [isPosterOpen, setIsPosterOpen] = useState(true);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -53,39 +52,30 @@ function App() {
       }
     };
 
-    // if (!alertShown.current) {
-    //   alert(
-    //     "Important Message:\n\nDue to some unavoidable administrative circumstances, Conference dates are being shifted from 17th-18th April to 20th-21st April."
-    //   );
-    //   alertShown.current = true;
-    // }
-
-    // return () => window.removeEventListener("scroll", handleScroll);
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // useEffect(() => {
-  //   if (!isPosterOpen) {
-  //     document.body.style.overflow = "";
-  //     return undefined;
-  //   }
+  useEffect(() => {
+    if (!isPosterOpen) {
+      return undefined;
+    }
 
-  //   const handleKeyDown = (event) => {
-  //     if (event.key === "Escape") {
-  //       setIsPosterOpen(false);
-  //     }
-  //   };
+    const previousOverflow = document.body.style.overflow;
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") {
+        setIsPosterOpen(false);
+      }
+    };
 
-  //   document.body.style.overflow = "hidden";
-  //   document.addEventListener("keydown", handleKeyDown);
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", handleKeyDown);
 
-  //   return () => {
-  //     document.body.style.overflow = "";
-  //     document.removeEventListener("keydown", handleKeyDown);
-  //   };
-  // }, [isPosterOpen]);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isPosterOpen]);
 
   return (
 
@@ -93,7 +83,7 @@ function App() {
 
       <SEO />
       
-      {/* {isPosterOpen && (
+      {isPosterOpen && (
         <div
           className="poster-modal"
           role="dialog"
@@ -106,12 +96,12 @@ function App() {
             onClick={(event) => event.stopPropagation()}
           >
             <h1 id="poster-modal-title" className="poster-modal__title">
-              ICSCIS 2026 Conference
+              ICSCIS 2027 Conference
             </h1>
             <img
               className="poster-modal__image"
-              src="/icsis-2026-poster.png"
-              alt="ICSCIS 2026 conference poster"
+              src="/icscis-2027-poster.png"
+              alt="ICSCIS 2027 conference poster"
             />
             <button
               className="poster-modal__close"
@@ -123,7 +113,7 @@ function App() {
             </button>
           </div>
         </div>
-      )} */}
+      )}
       <Header />
       <Markey />
       <Navbar isSticky={isSticky} />
