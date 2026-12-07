@@ -31,7 +31,8 @@ const menuItems = [
 
   { label: "Registration", href: "/registration" },
   { label: "Publication", href: "/publication" },
-  { label: "Keynote Sessions", href: "/keynote-sessions" },
+  // { label: "Keynote Sessions", href: "/keynote-sessions" },
+  { label: "Keynote Speaker", href: "/speakers" },
   {
     label: "Gallery",
     href: "/gallery",

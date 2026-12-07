@@ -57,13 +57,16 @@ const Homepagepublication = () => {
     <div className="w-full min-h-screen bg-gray-100 py-12 rounded-2xl px-4 ">
       {/* Heading */}
       <h1 className="text-3xl font-bold text-center mb-10">
-        Publications of ICRAECCT
+        Publications of ICRAECCT 2025
       </h1>
-      <div className="flex justify-center gap-4 mb-6">
+      <h3 className="text-2xl font-bold text-center mb-10">
+        Few Selected High Quality Manuscripts after substantial revision are the part of following Scopus Indexed Edited Books:
+      </h3>
+      {/* <div className="flex justify-center gap-4 mb-6">
         <button className="px-6 py-2 rounded-full bg-blue-600 text-white font-semibold">
           2025
         </button>
-      </div>
+      </div> */}
 {/* Cards */}
 <div className="space-y-6 w-full max-w-3xl mx-auto">
   {publications.map((book, index) => (

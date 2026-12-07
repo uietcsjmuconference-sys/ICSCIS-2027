@@ -46,217 +46,217 @@ const speakers = [
       "CEO at AMARITS Consulting, Dubai",
     ],
   },
-  {
-    img: img31,
-    name: "Prof. Sergei Levashkin",
-    title: "Professor",
-    details: [
-      "Director at Artificial Intelligence Lab, Russia"
-    ]
-  },
-  {
-    img: img3,
-    name: "Dr. Hari Mohan Pandey",
-    title: "Associate Professor (Sr. Lecturer) Data Science and Artificial Intelligence, Bournemouth University, U.K.",
-    details: [
-      "Top 2% scientist (2022 World Ranking list by Stanford University)"
-    ]
-  },
-  {
-    img: img30,
-    name: "Er. Anupama Aggarwal",
-    title: "Lead Data Scientist / Product Owner",
-    details: [
-      "ZeroG Lufthansa Group, Germany"
-    ]
-  },
-  {
-    img: img23,
-    name: "Kathyayan Goud Mula",
-    title: "Technical lead manager",
-    details: [
-      "Chime, USA"
-    ]
-  }, {
-    img: img7,
-    name: "Dr. Akhila Reddy Yadulla",
-    title: "Department of Information Technology",
-    details: [
-      "University of the Cumberlands, Williamsburg, Kentucky, USA"
-    ]
-  }, {
-    img: img8,
-    name: "Er. Abhinav Tripathi",
-    title: "Senior Director",
-    details: [
-      "Smarsh Inc., UK"
-    ]
-  }, {
-    img: img2,
-    name: "Md. Maksudul Amin",
-    title: "FCCA, CIA",
-    details: [
-      "Accounting, Data Analytics & Technologies at Pace University (Lubin School of Business) New York"
-    ]
-  }, {
-    img: img4,
-    name: "Anokh Kishore",
-    title: "Senior Software Engineering Manager",
-    details: [
-      "Capital One Financial Services, USA"
-    ]
-  }, {
-    img: img6,
-    name: "Harshendra Gite",
-    title: "Sr Director ",
-    details: [
-      "LTM LIMITED , USA"
-    ]
-  }, {
-    img: img9,
-    name: "Virendra Singh Chawra",
-    title: "Senior Specialist",
-    details: [
-      "Deloitte Consulting LLP, USA"
-    ]
-  }, {
-    img: img10,
-    name: "Divyaraj Singh Jatav",
-    title: "Supply Chain Planner 2",
-    details: [
-      "Westcliff University, USA"
-    ]
-  }, {
-    img: img11,
-    name: "Faiz Mulla",
-    title: "Product Manager / Business Analyst",
-    details: [
-      "Virginia Department of Social Services (VDSS), USA"
-    ]
-  }, {
-    img: img12,
-    name: "Sandeep Bharadwaj Mannapur",
-    title: "Lead AI&ML Engineer",
-    details: [
-      "ServiceNow, Inc., USA"
-    ]
-  }, {
-    img: img13,
-    name: "Shekar Vollem",
-    title: "Software Engineer",
-    details: [
-      "Capital One Financial Corporation, USA"
-    ]
-  }, {
-    img: img14,
-    name: "Mahamood Hussain Mirza",
-    title: "Software Engineer",
-    details: [
-      "Biztegy Analytics INC, USA"
-    ]
-  }, {
-    img: img15,
-    name: "Sai Kalyan Kumar Modini",
-    title: "GCP Cloud Specialist, Sustainable AI Lead",
-    details: [
-      "HSBC, USA"
-    ]
-  }, {
-    img: img16,
-    name: "Suneel Kumar Mogali",
-    title: "Lead Technical Consultant",
-    details: [
-      "USA"
-    ]
-  }, {
-    img: img17,
-    name: "Shailesh Sayarmal Chaudhary",
-    title: "Software Engineer, Amazon Web Services",
-    details: [
-      "USA"
-    ]
-  }, {
-    img: img18,
-    name: "Noopur Sharma",
-    title: "AI & Data Engineering Manager, Deloitte Consulting LLP",
-    details: [
-      "USA"
-    ]
-  }, {
-    img: img19,
-    name: "Chandan Malagalu Nagaraju",
-    title: "University of Alabama at Birmingham A2Z Ozone Inc., Louisville , KY USA",
-    details: [
-      ""
-    ]
-  }, {
-    img: img20,
-    name: "Venkata Jayadeep Patibandla",
-    title: "University of Louisville Context 4 Healthcare Chicago USA",
-    details: [
-      ""
-    ]
-  }, {
-    img: img21,
-    name: "Amol M. Khadge",
-    title: "MSR Technology Group IL USA",
-    details: [
-      ""
-    ]
-  }, {
-    img: img22,
-    name: "Mahatma Reddy Marri",
-    title: "Advanced systems administrator Texas, United states",
-    details: [
-      ""
-    ]
-  }, {
-    img: img24,
-    name: "Rakesh Gahlot",
-    title: "Mphasis Corporation, USA",
-    details: [
-      ""
-    ]
-  }, {
-    img: img25,
-    name: "Er. Himani Fnu",
-    title: "Cloud solution architect",
-    details: [
-      "Wipro Ltd. USA"
-    ]
-  },
-  {
-    img: img26,
-    name: "Mahendrakumar Kalal",
-    title: "Senior SAP analyst, O.C.Tanner",
-    details: [
-      "Salt Lake City, Utah, USA"
-    ]
-  },
-  {
-    img: img27,
-    name: "Ashish Srivastava",
-    title: "Founder aheadd.ai",
-    details: [
-      ""
-    ]
-  },
-  {
-    img: img28,
-    name: "Manas Srivastava",
-    title: "Sr. IEEE Member / Sr. Customer Engineer Google",
-    details: [
-      "Area of Expertise - Enterprise Applications, Data and AI"
-    ]
-  },
-  {
-    img: img29,
-    name: "Chandra Shekar Reddy Avula",
-    title: "Senior Software Engineer, Verizon, USA",
-    details: [
-      ""
-    ]
-  },
+  // {
+  //   img: img31,
+  //   name: "Prof. Sergei Levashkin",
+  //   title: "Professor",
+  //   details: [
+  //     "Director at Artificial Intelligence Lab, Russia"
+  //   ]
+  // },
+  // {
+  //   img: img3,
+  //   name: "Dr. Hari Mohan Pandey",
+  //   title: "Associate Professor (Sr. Lecturer) Data Science and Artificial Intelligence, Bournemouth University, U.K.",
+  //   details: [
+  //     "Top 2% scientist (2022 World Ranking list by Stanford University)"
+  //   ]
+  // },
+  // {
+  //   img: img30,
+  //   name: "Er. Anupama Aggarwal",
+  //   title: "Lead Data Scientist / Product Owner",
+  //   details: [
+  //     "ZeroG Lufthansa Group, Germany"
+  //   ]
+  // },
+  // {
+  //   img: img23,
+  //   name: "Kathyayan Goud Mula",
+  //   title: "Technical lead manager",
+  //   details: [
+  //     "Chime, USA"
+  //   ]
+  // }, {
+  //   img: img7,
+  //   name: "Dr. Akhila Reddy Yadulla",
+  //   title: "Department of Information Technology",
+  //   details: [
+  //     "University of the Cumberlands, Williamsburg, Kentucky, USA"
+  //   ]
+  // }, {
+  //   img: img8,
+  //   name: "Er. Abhinav Tripathi",
+  //   title: "Senior Director",
+  //   details: [
+  //     "Smarsh Inc., UK"
+  //   ]
+  // }, {
+  //   img: img2,
+  //   name: "Md. Maksudul Amin",
+  //   title: "FCCA, CIA",
+  //   details: [
+  //     "Accounting, Data Analytics & Technologies at Pace University (Lubin School of Business) New York"
+  //   ]
+  // }, {
+  //   img: img4,
+  //   name: "Anokh Kishore",
+  //   title: "Senior Software Engineering Manager",
+  //   details: [
+  //     "Capital One Financial Services, USA"
+  //   ]
+  // }, {
+  //   img: img6,
+  //   name: "Harshendra Gite",
+  //   title: "Sr Director ",
+  //   details: [
+  //     "LTM LIMITED , USA"
+  //   ]
+  // }, {
+  //   img: img9,
+  //   name: "Virendra Singh Chawra",
+  //   title: "Senior Specialist",
+  //   details: [
+  //     "Deloitte Consulting LLP, USA"
+  //   ]
+  // }, {
+  //   img: img10,
+  //   name: "Divyaraj Singh Jatav",
+  //   title: "Supply Chain Planner 2",
+  //   details: [
+  //     "Westcliff University, USA"
+  //   ]
+  // }, {
+  //   img: img11,
+  //   name: "Faiz Mulla",
+  //   title: "Product Manager / Business Analyst",
+  //   details: [
+  //     "Virginia Department of Social Services (VDSS), USA"
+  //   ]
+  // }, {
+  //   img: img12,
+  //   name: "Sandeep Bharadwaj Mannapur",
+  //   title: "Lead AI&ML Engineer",
+  //   details: [
+  //     "ServiceNow, Inc., USA"
+  //   ]
+  // }, {
+  //   img: img13,
+  //   name: "Shekar Vollem",
+  //   title: "Software Engineer",
+  //   details: [
+  //     "Capital One Financial Corporation, USA"
+  //   ]
+  // }, {
+  //   img: img14,
+  //   name: "Mahamood Hussain Mirza",
+  //   title: "Software Engineer",
+  //   details: [
+  //     "Biztegy Analytics INC, USA"
+  //   ]
+  // }, {
+  //   img: img15,
+  //   name: "Sai Kalyan Kumar Modini",
+  //   title: "GCP Cloud Specialist, Sustainable AI Lead",
+  //   details: [
+  //     "HSBC, USA"
+  //   ]
+  // }, {
+  //   img: img16,
+  //   name: "Suneel Kumar Mogali",
+  //   title: "Lead Technical Consultant",
+  //   details: [
+  //     "USA"
+  //   ]
+  // }, {
+  //   img: img17,
+  //   name: "Shailesh Sayarmal Chaudhary",
+  //   title: "Software Engineer, Amazon Web Services",
+  //   details: [
+  //     "USA"
+  //   ]
+  // }, {
+  //   img: img18,
+  //   name: "Noopur Sharma",
+  //   title: "AI & Data Engineering Manager, Deloitte Consulting LLP",
+  //   details: [
+  //     "USA"
+  //   ]
+  // }, {
+  //   img: img19,
+  //   name: "Chandan Malagalu Nagaraju",
+  //   title: "University of Alabama at Birmingham A2Z Ozone Inc., Louisville , KY USA",
+  //   details: [
+  //     ""
+  //   ]
+  // }, {
+  //   img: img20,
+  //   name: "Venkata Jayadeep Patibandla",
+  //   title: "University of Louisville Context 4 Healthcare Chicago USA",
+  //   details: [
+  //     ""
+  //   ]
+  // }, {
+  //   img: img21,
+  //   name: "Amol M. Khadge",
+  //   title: "MSR Technology Group IL USA",
+  //   details: [
+  //     ""
+  //   ]
+  // }, {
+  //   img: img22,
+  //   name: "Mahatma Reddy Marri",
+  //   title: "Advanced systems administrator Texas, United states",
+  //   details: [
+  //     ""
+  //   ]
+  // }, {
+  //   img: img24,
+  //   name: "Rakesh Gahlot",
+  //   title: "Mphasis Corporation, USA",
+  //   details: [
+  //     ""
+  //   ]
+  // }, {
+  //   img: img25,
+  //   name: "Er. Himani Fnu",
+  //   title: "Cloud solution architect",
+  //   details: [
+  //     "Wipro Ltd. USA"
+  //   ]
+  // },
+  // {
+  //   img: img26,
+  //   name: "Mahendrakumar Kalal",
+  //   title: "Senior SAP analyst, O.C.Tanner",
+  //   details: [
+  //     "Salt Lake City, Utah, USA"
+  //   ]
+  // },
+  // {
+  //   img: img27,
+  //   name: "Ashish Srivastava",
+  //   title: "Founder aheadd.ai",
+  //   details: [
+  //     ""
+  //   ]
+  // },
+  // {
+  //   img: img28,
+  //   name: "Manas Srivastava",
+  //   title: "Sr. IEEE Member / Sr. Customer Engineer Google",
+  //   details: [
+  //     "Area of Expertise - Enterprise Applications, Data and AI"
+  //   ]
+  // },
+  // {
+  //   img: img29,
+  //   name: "Chandra Shekar Reddy Avula",
+  //   title: "Senior Software Engineer, Verizon, USA",
+  //   details: [
+  //     ""
+  //   ]
+  // },
 
 
 ];
