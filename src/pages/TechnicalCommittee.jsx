@@ -48,7 +48,7 @@ const TechnicalCommittee = () => {
                 <li>Prof. (Dr.) Rajeev Srivastava, IIT BHU</li>
                 <li>Prof. (Dr.) Arpan Kumar Kar, Professor, IIT Delhi</li>
                 <li>Prof. (Dr.) Prabodh Bajpai, IIT Kanpur</li>
-                <li>Prof. (Dr.) Vineet Kansal, IET Lucknow, India</li>
+                <li>Prof. (Dr.) Vineet Kansal, Director, IIIT Pune</li>
                 <li>Prof. (Dr.) Manish Gaur, IIIT Una, India</li>
                 <li>
                   Prof.(Dr.) Brijesh Kumar, Indira Gandhi Delhi Technical
