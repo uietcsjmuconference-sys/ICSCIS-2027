@@ -1,21 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://csjmu-icscis2027.vercel.app/</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/about</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/call-for-papers</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/important-dates</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/author-info</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/publication</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/speakers</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/advisory-committee</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/technical-committee</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/steering-committee</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/call-for-reviewers</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/contact-us</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/submission-guidelines</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/call-for-special-session</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/call-for-sponsorship</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/kanpur</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/peer-review-policy</loc></url>
-  <url><loc>https://csjmu-icscis2027.vercel.app/cmt-acknowledgement</loc></url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/about</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/call-for-papers</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/important-dates</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/author-info</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/publication</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/speakers</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/advisory-committee</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/technical-committee</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/steering-committee</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/call-for-reviewers</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/contact-us</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/submission-guidelines</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/call-for-special-session</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/call-for-sponsorship</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/kanpur</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
+  <url>
+    <loc>https://csjmu-icscis2027.vercel.app/peer-review-policy</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+
 </urlset>
