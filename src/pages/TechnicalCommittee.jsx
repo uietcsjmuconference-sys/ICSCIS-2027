@@ -102,6 +102,9 @@ const TechnicalCommittee = () => {
                   Prof. (Dr.) Manoj Diwakar, Graphic Era Deemed to be
                   University, India
                 </li>
+                <li>
+                  Prof. Aleksandr Yurevich Chebotarev, Institute of Mathematics and Computer Technologies, Far Eastern Federal University (FEFU), Russia
+                </li>
                 <li>Dr. Mohammad Al Khaldy, University of Petra, Jordon</li>
                 <li>
                   Dr. Hari Mohan Pandey (Top 2% Scientist), Computer Science
@@ -242,6 +245,9 @@ const TechnicalCommittee = () => {
                 
                 <li>Satyam Nikhra, Technical Lead and Staff Software Engineer at Earnest in San Francisco, USA.</li>
 
+                <li>Rukhsar Ayub, Department of Computer Science, HSE University Saint Petersburg, Russia</li>
+                  
+                <li>Mr. Nirav Narendrakumar Modh, Infosys Limited, Canada</li>
               </ul>
             </div>
           </div>
