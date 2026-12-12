@@ -157,11 +157,6 @@ const TechnicalCommittee = () => {
                   Goethe-Uni Frankfurt, Germany
                 </li>
                 <li>
-                  Dr. Rajeev Kumar Shakya, Department of Electronics and
-                  Communication Engineering, Adama Science and Technology
-                  University, Ethiopia
-                </li>
-                <li>
                   Dr. Dzati Athiar Ramli, School of Electrical & Electronic
                   Engineering, Universiti Sains, Malaysia
                 </li>
