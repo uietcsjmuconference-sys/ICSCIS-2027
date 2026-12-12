@@ -91,11 +91,6 @@ const AdvisoryCommittee = () => {
                   Goethe-Uni Frankfurt, Germany
                 </li>
                 <li>
-                  Dr. Rajeev Kumar Shakya, Department of Electronics and
-                  Communication Engineering, Adama Science and Technology
-                  University, Ethiopia
-                </li>
-                <li>
                   Prof. António Rocha, Polytechnic Institute of Cávado and Ave, Portugal
                 </li>
                 <li>
