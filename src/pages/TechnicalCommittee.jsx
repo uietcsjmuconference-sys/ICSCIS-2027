@@ -105,6 +105,8 @@ const TechnicalCommittee = () => {
                 <li>
                   Prof. Aleksandr Yurevich Chebotarev, Institute of Mathematics and Computer Technologies, Far Eastern Federal University (FEFU), Russia
                 </li>
+
+                <li>Prof Shaik Mastan Vali, University of Technology and Applied Sciences (UTAS), Oman</li>
                 <li>Dr. Mohammad Al Khaldy, University of Petra, Jordon</li>
                 <li>
                   Dr. Hari Mohan Pandey (Top 2% Scientist), Computer Science
@@ -223,6 +225,8 @@ const TechnicalCommittee = () => {
                 <li>
                   Dr. Ajay Narayan Shukla, Graphic Era Hill University, Dehradun
                 </li>
+                <li>Dr. Eyman F. A. Elsmany, University of Gezira, Sudan</li>
+                <li>Dr. Mukhalad Al Nasrawi, La Trobe University, Australia</li>
                 <li>Sibaram Prasad Panda – Database Architect, Data and Analytics – Decision Ready Solutions, Irvine, California</li>
 
                 <li>Gaurav Sarraf – Senior Security Software Engineer, Lumen Technologies; Founder & Advisor, Atlantis Robotics</li>
@@ -247,7 +251,9 @@ const TechnicalCommittee = () => {
 
                 <li>Rukhsar Ayub, Department of Computer Science, HSE University Saint Petersburg, Russia</li>
                   
-                <li>Mr. Nirav Narendrakumar Modh, Infosys Limited, Canada</li>
+                <li>Nirav Narendrakumar Modh, Infosys Limited, Canada</li>
+                <li>Abhinav Tripathi, Smarsh, UK</li>
+                <li>Anupama Aggarwal, Cologne, North Rhine-Westphalia, Germany</li>
               </ul>
             </div>
           </div>

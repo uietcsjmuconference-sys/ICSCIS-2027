@@ -39,6 +39,8 @@ const AdvisoryCommittee = () => {
                 <li>
                   Prof. Aleksandr Yurevich Chebotarev, Institute of Mathematics and Computer Technologies, Far Eastern Federal University (FEFU), Russia
                 </li>
+                
+                <li>Prof Shaik Mastan Vali, University of Technology and Applied Sciences (UTAS), Oman</li>
                 <li>
                   Dr. Hari Mohan Pandey, Computer Science Department (Data
                   Science and AI), Bournemouth University, UK
@@ -122,12 +124,16 @@ const AdvisoryCommittee = () => {
                 <li>
                   Dr. Andrei Andreevich Sushchenko, Institute of Applied Mathematics, Far Eastern Branch of the Russian Academy of Sciences
                 </li>
+                <li>Dr. Eyman F. A. Elsmany, University of Gezira, Sudan</li>
+                <li>Dr. Mukhalad Al Nasrawi, La Trobe University, Australia</li>
                 <li>
                   Mr. Ibrahim Hayatu Hassan, Ahmadu Bello University, Nigeria
                 </li>
                 <li>
                   Rukhsar Ayub, Department of Computer Science, HSE University Saint Petersburg, Russia
                 </li>
+                <li>Abhinav Tripathi, Smarsh, UK</li>
+                <li>Anupama Aggarwal, Cologne, North Rhine-Westphalia, Germany</li>
                 
               </ul>
             </div>
