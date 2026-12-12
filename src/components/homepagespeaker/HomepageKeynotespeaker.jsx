@@ -63,14 +63,14 @@ const speakers = [
       "Top 2% scientist (2022 World Ranking list by Stanford University)"
     ]
   },
-  // {
-  //   img: img30,
-  //   name: "Er. Anupama Aggarwal",
-  //   title: "Lead Data Scientist / Product Owner",
-  //   details: [
-  //     "ZeroG Lufthansa Group, Germany"
-  //   ]
-  // },
+  {
+    img: img30,
+    name: "Er. Anupama Aggarwal",
+    title: "Lead Data Scientist / Product Owner",
+    details: [
+      "ZeroG Lufthansa Group, Germany"
+    ]
+  },
   // {
   //   img: img23,
   //   name: "Kathyayan Goud Mula",
@@ -85,14 +85,16 @@ const speakers = [
   //   details: [
   //     "University of the Cumberlands, Williamsburg, Kentucky, USA"
   //   ]
-  // }, {
-  //   img: img8,
-  //   name: "Er. Abhinav Tripathi",
-  //   title: "Senior Director",
-  //   details: [
-  //     "Smarsh Inc., UK"
-  //   ]
-  // }, {
+  // }, 
+  {
+    img: img8,
+    name: "Er. Abhinav Tripathi",
+    title: "Senior Director",
+    details: [
+      "Smarsh Inc., UK"
+    ]
+  }, 
+  // {
   //   img: img2,
   //   name: "Md. Maksudul Amin",
   //   title: "FCCA, CIA",
