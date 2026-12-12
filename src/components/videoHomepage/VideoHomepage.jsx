@@ -1,5 +1,6 @@
 import React from "react";
-import video from "../../assets/videocsjmu.mp4"; // Adjust the path as necessary
+// import video from "../../assets/videocsjmu.mp4"; // Adjust the path as necessary
+import video from "../../assets/UIETVideo.mp4";
 import uietimage from "../../assets/uietimage.jpg"; // Adjust the path as necessary
 const VideoHomepage = () => {
   return (
