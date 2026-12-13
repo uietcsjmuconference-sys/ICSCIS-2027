@@ -19,7 +19,8 @@ import img17 from "../../assets/imagespeakers/Shailesh_Sayarmal_Chaudhary.jpeg";
 import img18 from "../../assets/imagespeakers/Noopur_sharma.jpeg";
 import img19 from "../../assets/imagespeakers/Chandan-Malagalu-Nagaraju.jpeg";
 import img20 from "../../assets/imagespeakers/Venkata_Jayadeep_Patibandla.jpeg";
-import img21 from "../../assets/imagespeakers/Amol_M._Khadge.jpeg";
+// import img21 from "../../assets/imagespeakers/Amol_M._Khadge.jpeg";
+import img21 from "../../assets/imagespeakers/Dr_Seleznev_Tim-BoIHWjZN.jpg";
 import img22 from "../../assets/imagespeakers/Mahatma_Reddy_Marri.jpeg";
 import img23 from "../../assets/imagespeakers/KathyayanGoudMula-BJsR-Uv7.jpg";
 import img24 from "../../assets/imagespeakers/Rakesh_Gahlot.jpeg";
@@ -46,30 +47,30 @@ const speakers = [
       "CEO at AMARITS Consulting, Dubai",
     ],
   },
-  // {
-  //   img: img31,
-  //   name: "Prof. Sergei Levashkin",
-  //   title: "Professor",
-  //   details: [
-  //     "Director at Artificial Intelligence Lab, Russia"
-  //   ]
-  // },
-  // {
-  //   img: img3,
-  //   name: "Dr. Hari Mohan Pandey",
-  //   title: "Associate Professor (Sr. Lecturer) Data Science and Artificial Intelligence, Bournemouth University, U.K.",
-  //   details: [
-  //     "Top 2% scientist (2022 World Ranking list by Stanford University)"
-  //   ]
-  // },
-  // {
-  //   img: img30,
-  //   name: "Er. Anupama Aggarwal",
-  //   title: "Lead Data Scientist / Product Owner",
-  //   details: [
-  //     "ZeroG Lufthansa Group, Germany"
-  //   ]
-  // },
+  {
+    img: img31,
+    name: "Prof. Sergei Levashkin",
+    title: "Professor",
+    details: [
+      "Director at Artificial Intelligence Lab, Russia"
+    ]
+  },
+  {
+    img: img3,
+    name: "Dr. Hari Mohan Pandey",
+    title: "Associate Professor (Sr. Lecturer) Data Science and Artificial Intelligence, Bournemouth University, U.K.",
+    details: [
+      "Top 2% scientist (2022 World Ranking list by Stanford University)"
+    ]
+  },
+  {
+    img: img30,
+    name: "Er. Anupama Aggarwal",
+    title: "Lead Data Scientist / Product Owner",
+    details: [
+      "ZeroG Lufthansa Group, Germany"
+    ]
+  },
   // {
   //   img: img23,
   //   name: "Kathyayan Goud Mula",
@@ -84,14 +85,16 @@ const speakers = [
   //   details: [
   //     "University of the Cumberlands, Williamsburg, Kentucky, USA"
   //   ]
-  // }, {
-  //   img: img8,
-  //   name: "Er. Abhinav Tripathi",
-  //   title: "Senior Director",
-  //   details: [
-  //     "Smarsh Inc., UK"
-  //   ]
-  // }, {
+  // }, 
+  {
+    img: img8,
+    name: "Er. Abhinav Tripathi",
+    title: "Senior Director",
+    details: [
+      "Smarsh Inc., UK"
+    ]
+  }, 
+  // {
   //   img: img2,
   //   name: "Md. Maksudul Amin",
   //   title: "FCCA, CIA",
@@ -203,7 +206,16 @@ const speakers = [
   //   details: [
   //     ""
   //   ]
-  // }, {
+  // },
+  {
+      img: img21,
+      name: "Prof. Seleznev Tim",
+      title: "AI and Robotics Lab",
+      details: [
+        "Far Eastern Federal University, Russia"
+      ]
+  }, 
+  // {
   //   img: img22,
   //   name: "Mahatma Reddy Marri",
   //   title: "Advanced systems administrator Texas, United states",
@@ -217,14 +229,15 @@ const speakers = [
   //   details: [
   //     ""
   //   ]
-  // }, {
-  //   img: img25,
-  //   name: "Er. Himani Fnu",
-  //   title: "Cloud solution architect",
-  //   details: [
-  //     "Wipro Ltd. USA"
-  //   ]
-  // },
+  // }, 
+  {
+    img: img25,
+    name: "Er. Himani Fnu",
+    title: "Cloud solution architect",
+    details: [
+      "Wipro Ltd. USA"
+    ]
+  },
   // {
   //   img: img26,
   //   name: "Mahendrakumar Kalal",

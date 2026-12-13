@@ -37,6 +37,11 @@ const AdvisoryCommittee = () => {
                   Informatics, Russia
                 </li>
                 <li>
+                  Prof. Aleksandr Yurevich Chebotarev, Institute of Mathematics and Computer Technologies, Far Eastern Federal University (FEFU), Russia
+                </li>
+                
+                <li>Prof Shaik Mastan Vali, University of Technology and Applied Sciences (UTAS), Oman</li>
+                <li>
                   Dr. Hari Mohan Pandey, Computer Science Department (Data
                   Science and AI), Bournemouth University, UK
                 </li>
@@ -91,11 +96,6 @@ const AdvisoryCommittee = () => {
                   Goethe-Uni Frankfurt, Germany
                 </li>
                 <li>
-                  Dr. Rajeev Kumar Shakya, Department of Electronics and
-                  Communication Engineering, Adama Science and Technology
-                  University, Ethiopia
-                </li>
-                <li>
                   Prof. António Rocha, Polytechnic Institute of Cávado and Ave, Portugal
                 </li>
                 <li>
@@ -122,8 +122,19 @@ const AdvisoryCommittee = () => {
                   Dr. Tim Seleznev, Far Eastern Federal University, Russia
                 </li>
                 <li>
+                  Dr. Andrei Andreevich Sushchenko, Institute of Applied Mathematics, Far Eastern Branch of the Russian Academy of Sciences
+                </li>
+                <li>Dr. Eyman F. A. Elsmany, University of Gezira, Sudan</li>
+                <li>Dr. Mukhalad Al Nasrawi, La Trobe University, Australia</li>
+                <li>
                   Mr. Ibrahim Hayatu Hassan, Ahmadu Bello University, Nigeria
                 </li>
+                <li>
+                  Rukhsar Ayub, Department of Computer Science, HSE University Saint Petersburg, Russia
+                </li>
+                <li>Abhinav Tripathi, Smarsh, UK</li>
+                <li>Anupama Aggarwal, Cologne, North Rhine-Westphalia, Germany</li>
+                
               </ul>
             </div>
 
@@ -236,6 +247,8 @@ const AdvisoryCommittee = () => {
                 <li>Prof. Aditya Kaushik, Delhi Technological University</li>
                 <li>Prof. A. Velayudham, CAPE Institute of Technology, Tamil Nadu, India</li>
                 <li>Dr. Deepak Bhatia, Rajasthan Technical University</li>
+                <li>Dr. Andrei Andreevich Sushchenko, Institute of Applied Mathematics, Far Eastern Branch of the Russian Academy of Sciences</li>
+                <li>Mr. Nirav Narendrakumar Modh, Infosys Limited, Canada</li>
               </ul>
             </div>
           </div>
