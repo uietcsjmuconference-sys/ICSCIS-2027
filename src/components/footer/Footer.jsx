@@ -14,29 +14,6 @@ import uietimage from "../../assets/uietimage.jpg";
 export default function Footer() {
   return (
     <footer className="w-full relative overflow-hidden mt-[55px] text-white">
-      {/* Full width container */}
-      <div className="relative w-full px-4 py-6 lg:py-8">
-        {/* Background image */}
-        <img
-          src={uietimage}
-          alt="Background"
-          className="absolute inset-0 w-full h-full object-cover z-0"
-        />
-
-        {/* Overlay */}
-        <div className="relative z-10 w-full bg-[#1B305C]/80 px-8 py-6 flex flex-col justify-between rounded-lg">
-          <div className="text-center space-y-2">
-            <p className="text-xs md:text-sm">
-              Copyright © ICSCIS 2027 - All Rights Reserved.
-            </p>
-            <p className="text-xs md:text-sm text-[#1B305C]">
-               Designed by CSE Department UIET CSJMU Kanpur
-
-            </p>
-            
-          </div>
-        </div>
-      </div>
       <div className="max-w-7xl mx-auto bg-yellow-50 shadow-md rounded-2xl p-6 border-l-4 border-yellow-500 my-8">
         <p className="text-yellow-800 font-medium leading-relaxed">
           <strong>
@@ -45,6 +22,34 @@ export default function Footer() {
           ORGANIZERS WILL NOT BE RESPONSIBLE FOR ANY KIND OF QUALITY ISSUE REFLECTING IN THE MANUSCRIPT FROM AUTHOR SIDE. MERELY ACCEPTANCE FOR THE CONFERENCE PRESENTATION DOES NOT GAURANTEE THE PUBLICATION OF MANUSCRIPT. AUTHOR MUST ADHERE TO THE STRONG TECHNICAL QUALITY AND FORMATTING GUIDELINES OF THE PUBLISHER. FINAL PUBLICATION DECISION WILL BE OF THE PUBLISHER.
         </p>
         <p>** Scopus Indexing subject to the fulfilment of passing quality check by Scopus.</p>
+      </div>
+
+      <div class="text-black py-3">
+        The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was
+        provided for free by Microsoft, and they bore all expenses, including costs for Azure cloud services as well as for
+        software development and support.
+      </div>
+
+      {/* Full width container */}
+      <div className="relative w-full px-4 py-6 lg:py-8">
+        {/* Background image */}
+        <img
+          src={uietimage}
+          alt="Background"
+          className="absolute inset-0 w-full h-full object-cover z-0"
+        />
+        {/* Overlay */}
+        <div className="relative z-10 w-full bg-[#1B305C]/80 px-8 py-6 flex flex-col justify-between rounded-lg">
+          <div className="text-center space-y-2">
+            <p className="text-xs md:text-sm">
+              Copyright &copy; ICSCIS {new Date().getFullYear()} - All Rights Reserved.
+            </p>
+            <p className="text-xs md:text-sm">
+              Designed by CSE Department UIET CSJMU Kanpur
+            </p>
+
+          </div>
+        </div>
       </div>
     </footer>
   );
