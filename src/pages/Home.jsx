@@ -48,7 +48,7 @@ const Home = () => {
           <span>
             The{" "}
             <strong>
-              2nd International Conference on Sustainable Computing and Intelligent Systems (ICSCIS 2027)
+              2<sup>nd</sup> International Conference on Sustainable Computing and Intelligent Systems (ICSCIS 2027)
             </strong>{" "}
             is a distinguished global forum dedicated to advancing research and
             innovation at the intersection of cutting-edge computing,
