@@ -103,6 +103,7 @@ const pageSEO = {
   },
 };
 
+
 function setMetaTag(attribute, key, content) {
   let element = document.head.querySelector(`meta[${attribute}="${key}"]`);
   if (!element) {
@@ -127,6 +128,11 @@ function SEO() {
   const location = useLocation();
 
   useEffect(() => {
+    if (location.pathname === "/") {
+      return;
+    }
+
+    // Keep your existing SEO logic below
     const path = location.pathname.replace(/\/+$/, "") || "/";
     const page = pageSEO[path] || {
       title: `ICSCIS 2027 | CSJMU Kanpur`,
