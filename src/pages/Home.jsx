@@ -1,4 +1,5 @@
 import React from "react";
+import { Helmet } from "react-helmet-async";
 import Carousel from '../components/crousels/Carousel'
 import AboutUniversity from "../components/sections/about/AboutUniversity";
 import AboutConference from "../components/sections/about/AboutConference";
@@ -32,7 +33,7 @@ const Home = () => {
           ICSCIS 2027 | 2nd International Conference on Sustainable Computing
           and Intelligent Systems | CSJMU Kanpur
         </title>
-        
+
         {/* <!-- Google Verification --> */}
         <meta
           name="google-site-verification"
