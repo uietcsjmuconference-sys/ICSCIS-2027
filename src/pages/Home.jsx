@@ -22,15 +22,93 @@ import KeynoteSessions from "../components/keynoteSessions/KeynoteSessions";
 import KeynoteSessions2025 from "../components/keynoteSessions/KeynoteSessions2025";
 
 
+
 const Home = () => {
   return (
     <>
+      <Helmet>
+        {/* Primary SEO */}
+        <title>
+          ICSCIS 2027 | 2nd International Conference on Sustainable Computing
+          and Intelligent Systems | CSJMU Kanpur
+        </title>
+        
+        {/* <!-- Google Verification --> */}
+        <meta
+          name="google-site-verification"
+          content="S1kNnN6xDcG2KvAT4Tl4Vr0NL2fItVi3XS5WbsUPZFU"
+        />
+
+        <meta
+          name="description"
+          content="Join the 2nd International Conference on Sustainable Computing and Intelligent Systems (ICSCIS 2027), organised by UIET, Chhatrapati Shahu Ji Maharaj University, Kanpur, India. Explore research, paper submissions, keynote sessions and publication opportunities."
+        />
+
+        <meta
+          name="keywords"
+          content="ICSCIS 2027, International Conference, Sustainable Computing, Intelligent Systems, CSJMU Kanpur, UIET CSJMU, Research Conference 2027, Call for Papers, Artificial Intelligence, Machine Learning, Green Computing"
+        />
+
+        <meta name="robots" content="index, follow" />
+        <meta name="googlebot" content="index, follow" />
+
+        {/* Canonical URL */}
+        <link
+          rel="canonical"
+          href="https://csjmu-icscis2027.vercel.app/"
+        />
+
+        {/* Open Graph / Facebook / LinkedIn */}
+        <meta property="og:type" content="website" />
+        <meta
+          property="og:title"
+          content="ICSCIS 2027 | CSJMU Kanpur"
+        />
+        <meta
+          property="og:description"
+          content="2nd International Conference on Sustainable Computing and Intelligent Systems (ICSCIS 2027), organised by UIET, CSJMU Kanpur, India."
+        />
+        <meta
+          property="og:url"
+          content="https://csjmu-icscis2027.vercel.app/"
+        />
+        <meta
+          property="og:site_name"
+          content="ICSCIS 2027 | CSJMU Kanpur"
+        />
+        <meta
+          property="og:image"
+          content="https://csjmu-icscis2027.vercel.app/og__ICSCIS.jpg"
+        />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+
+        {/* Twitter / X */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+          name="twitter:title"
+          content="ICSCIS 2027 | CSJMU Kanpur"
+        />
+        <meta
+          name="twitter:description"
+          content="Join ICSCIS 2027 at CSJMU Kanpur. Explore sustainable computing, intelligent systems and emerging research."
+        />
+        <meta
+          name="twitter:image"
+          content="https://csjmu-icscis2027.vercel.app/og__ICSCIS.jpg"
+        />
+
+        {/* Language */}
+        <meta http-equiv="content-language" content="en-IN" />
+      </Helmet>
+
+
       {/* <div className="relative"> */}
 
       {/* Floating Left Button */}
       {/* <Announcements /> */}
 
-     {/* </div> */}
+      {/* </div> */}
 
       <VideoHomepage />
       <Carousel />
@@ -41,9 +119,9 @@ const Home = () => {
       <div className="bg-gray-100 px-6 py-10 text-black rounded-lg">
         {/* Section: About the Conference */}
         <h2 className="text-center text-2xl font-semibold mb-6">
-            About the Conference
-          </h2>
-        
+          About the Conference
+        </h2>
+
         <p className="max-w-5xl mx-auto text-justify leading-7 space-y-4">
           <span>
             The{" "}
@@ -65,7 +143,7 @@ const Home = () => {
             collaboration to address urgent environmental, economic, and social
             challenges through sustainable technological solutions.
           </span>
- 
+
           <span className="mt-4">
             In an era marked by rapid digital transformation and environmental
             concerns, the role of emerging computing and communication
@@ -90,7 +168,7 @@ const Home = () => {
         <KeynoteSessions2025 />
         <Homepagekeynotesession />
         <Homepagepublication />
-        <CountryFlags /> 
+        <CountryFlags />
         {/* 
         
         <Homepagevideo />
