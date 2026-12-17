@@ -34,6 +34,12 @@ const Home = () => {
           and Intelligent Systems | CSJMU Kanpur
         </title>
 
+        {/* SEO Keywords */}
+        <meta
+          name="keywords"
+          content="ICSCIS 2027, CSJMU Conference 2027, CSJM University Upcoming Conferences, ICSCIS, UIET Conference, CSE Conference, CSE Department UIET CSJM University Kanpur, CSJMU Conference, Emerging Computing, Communication Technologies, Sustainable Future, Artificial Intelligence, AI, Internet of Things, IoT, Cybersecurity, Research Conference, Academic Conference, CSJMU Upcoming Conferences, Sustainability Conference 2027, Intelligent Systems, Green Computing, Machine Learning, Data Science, Cloud Computing, Blockchain Technology, Sustainable Computing"
+        />
+
         {/* <!-- Google Verification --> */}
         <meta
           name="google-site-verification"
