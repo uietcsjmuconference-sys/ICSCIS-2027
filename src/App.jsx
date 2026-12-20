@@ -39,6 +39,7 @@ import KeynoteSessions from "./components/keynoteSessions/KeynoteSessions";
 // import KeynoteSessions2025 from "./components/keynoteSessions/KeynoteSessions2025";
 import CallForReviewers from "./pages/CallForReviewers";
 import SEO from "./components/SEO";
+import PublicationStatus from "./pages/PublicationStatus";
 
 function App() {
   const [isSticky, setIsSticky] = useState(false);
@@ -129,6 +130,7 @@ function App() {
         <Route path="/author-info" element={<AuthorInfo />} />
         <Route path="/registration" element={<Willbesoon />} />
         <Route path="/publication" element={<Publication />} />
+        <Route path="/publication-status" element={<PublicationStatus />} />
         <Route path="/speakers" element={<HomepageKeynotespeaker />} />
         <Route path="/keynote-sessions" element={<Willbesoon />} />
         {/* <Route path="/keynote-sessions-2025" element={<KeynoteSessions2025 />} /> */}

@@ -14,6 +14,7 @@ import Homepagekeynotesession from "../components/homepagekeynotesession/Homepag
 import HomepageKeynotespeaker from "../components/homepagespeaker/HomepageKeynotespeaker";
 import Homepagemediapartner from "../components/homepagemediapartner/Homepagemediapartner";
 import Homepagepublication2026 from "../components/homepagepublication/Homepagepublication2026";
+import Home_page_publication2026 from "../components/homepagepublication/Home_page_publication2026";
 // import Homepagepublication from "../components/homepagepublication/Homepagepublication";
 import Indexing from "../components/sections/about/Indexing";
 import FundedBy from "../components/sections/FundedBy";
@@ -168,6 +169,7 @@ const Home = () => {
         {/* <HomepageKeynotespeaker /> */}
         <Homepageimg2026 />
         <KeynoteSessions />
+        <Home_page_publication2026 />
         <CountryFlags2026 />
 
 
