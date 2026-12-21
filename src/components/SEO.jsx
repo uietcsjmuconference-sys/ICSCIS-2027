@@ -150,6 +150,7 @@ function SEO() {
     setMetaTag("name", "googlebot", "index, follow");
 
     setCanonical(canonicalURL);
+    setMetaTag("name", "keywords", "ICSCIS 2027, CSJMU Conference 2027, CSJM University Upcoming Conferences, ICSCIS, UIET Conference, CSE Conference, CSE Department UIET CSJM University Kanpur, CSJMU Conference, Emerging Computing, Communication Technologies, Sustainable Future, Artificial Intelligence, AI, Internet of Things, IoT, Cybersecurity, Research Conference, Academic Conference, CSJMU Upcoming Conferences, Sustainability Conference 2027, Intelligent Systems, Green Computing, Machine Learning, Data Science, Cloud Computing, Blockchain Technology, Sustainable Computing")
 
     setMetaTag("property", "og:type", "website");
     setMetaTag("property", "og:title", page.title);
@@ -159,6 +160,8 @@ function SEO() {
     setMetaTag("name", "twitter:card", "summary_large_image");
     setMetaTag("name", "twitter:title", page.title);
     setMetaTag("name", "twitter:description", page.description);
+    setMetaTag("property", "og:image", "https://csjmu-icscis2027.vercel.app/og__ICSCIS.jpg")
+
   }, [location.pathname]);
 
   return null;
