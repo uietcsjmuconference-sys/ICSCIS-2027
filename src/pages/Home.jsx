@@ -44,7 +44,7 @@ const Home = () => {
         {/* <!-- Google Verification --> */}
         <meta
           name="google-site-verification"
-          content="S1kNnN6xDcG2KvAT4Tl4Vr0NL2fItVi3XS5WbsUPZFU"
+          content="c2gdGhua-iXxZj5WJCoUOY8gVCy8mZGlGohvS6AYCbQ"
         />
 
         <meta

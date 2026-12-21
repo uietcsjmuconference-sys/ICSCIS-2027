@@ -143,6 +143,8 @@ function SEO() {
     document.title = page.title;
     setMetaTag("name", "description", page.description);
 
+    setMetaTag("name", "content", " c2gdGhua-iXxZj5WJCoUOY8gVCy8mZGlGohvS6AYCbQ")
+
     // No public route is intentionally blocked from indexing here.
     setMetaTag("name", "robots", "index, follow");
     setMetaTag("name", "googlebot", "index, follow");
@@ -154,7 +156,6 @@ function SEO() {
     setMetaTag("property", "og:description", page.description);
     setMetaTag("property", "og:url", canonicalURL);
     setMetaTag("property", "og:site_name", SITE_NAME);
-
     setMetaTag("name", "twitter:card", "summary_large_image");
     setMetaTag("name", "twitter:title", page.title);
     setMetaTag("name", "twitter:description", page.description);
