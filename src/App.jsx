@@ -40,6 +40,7 @@ import KeynoteSessions from "./components/keynoteSessions/KeynoteSessions";
 import CallForReviewers from "./pages/CallForReviewers";
 import SEO from "./components/SEO";
 import PublicationStatus from "./pages/PublicationStatus";
+import ConferenceCountdown from "./components/ConferenceCountdown";
 
 function App() {
   const [isSticky, setIsSticky] = useState(false);
@@ -117,6 +118,7 @@ function App() {
       )}
       <Header />
       <Markey />
+      <ConferenceCountdown />
       <Navbar isSticky={isSticky} />
       <Routes>
         <Route path="/" element={<Home />} />

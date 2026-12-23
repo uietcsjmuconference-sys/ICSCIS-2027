@@ -1,29 +1,17 @@
-import React from "react";
 import { Helmet } from "react-helmet-async";
 import Carousel from '../components/crousels/Carousel'
 import AboutUniversity from "../components/sections/about/AboutUniversity";
-import AboutConference from "../components/sections/about/AboutConference";
 import VideoHomepage from "../components/videoHomepage/VideoHomepage";
 import CountryFlags from "../components/countryflags/Countryflag";
 import CountryFlags2026 from "../components/countryflags/Countryflag2026";
 import Homepageimg from "../components/homepageimg/Homepageimg";
-import Homepagevideo from "../components/homepagevideo/Homepagevideo";
-import HomepageSpeaker from "../components/homepagespeaker/Homepagespeaker";
 import Homepagepublication from "../components/homepagepublication/Homepagepublication";
 import Homepagekeynotesession from "../components/homepagekeynotesession/Homepagekeynotesession";
-import HomepageKeynotespeaker from "../components/homepagespeaker/HomepageKeynotespeaker";
-import Homepagemediapartner from "../components/homepagemediapartner/Homepagemediapartner";
-import Homepagepublication2026 from "../components/homepagepublication/Homepagepublication2026";
 import Home_page_publication2026 from "../components/homepagepublication/Home_page_publication2026";
 // import Homepagepublication from "../components/homepagepublication/Homepagepublication";
-import Indexing from "../components/sections/about/Indexing";
-import FundedBy from "../components/sections/FundedBy";
-import Announcements from "./Announcements";
 import Homepageimg2026 from "../components/homepageimg/Homepageimg2026";
 import KeynoteSessions from "../components/keynoteSessions/KeynoteSessions";
 import KeynoteSessions2025 from "../components/keynoteSessions/KeynoteSessions2025";
-
-
 
 const Home = () => {
   return (
@@ -107,7 +95,7 @@ const Home = () => {
         />
 
         {/* Language */}
-        <meta http-equiv="content-language" content="en-IN" />
+        <meta httpEquiv="content-language" content="en-IN" />
       </Helmet>
 
 
