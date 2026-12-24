@@ -17,7 +17,7 @@ export default function KeynoteSessions2025() {
     <main className="bg-slate-50 text-slate-900">
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="keynote-session-banner overflow-hidden rounded-3xl p-6 text-center text-white shadow-xl sm:p-10">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-black">
             ICRAECCT 2025 - Keynote Series
           </p>
           <div className="mt-4 flex flex-col items-center gap-8">
@@ -30,7 +30,7 @@ export default function KeynoteSessions2025() {
                 cybersecurity, cloud computing, and emerging technologies.
               </p>
               <div className="mt-8 border-t border-white/20 pt-6">
-                <p className="text-sm font-semibold uppercase tracking-wide text-sky-300">
+                <p className="text-sm font-semibold uppercase tracking-wide text-black">
                   Keynote spotlight
                 </p>
                 <img
@@ -47,7 +47,7 @@ export default function KeynoteSessions2025() {
                 <p className="mt-4 text-xl font-semibold text-white">
                   {spotlight.title}
                 </p>
-                <p className="mt-2 text-sky-300">
+                <p className="mt-2 text-black">
                   {spotlight.category} · {spotlight.date}
                 </p>
               </div>

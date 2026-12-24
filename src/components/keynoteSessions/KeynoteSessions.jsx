@@ -52,7 +52,7 @@ export default function KeynoteSessions() {
     <main className="bg-slate-50 text-slate-900">
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="keynote-session-banner overflow-hidden rounded-3xl p-6 text-center text-white shadow-xl sm:p-10">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-black">
             ICSCIS 2026 - Keynote Series
           </p>
           <div className="mt-4 flex flex-col items-center gap-8">
@@ -65,7 +65,7 @@ export default function KeynoteSessions() {
                 agentic AI, financial security, and intelligent systems.
               </p>
               <div className="mt-8 border-t border-white/20 pt-6">
-                <p className="text-sm font-semibold uppercase tracking-wide text-sky-300">
+                <p className="text-sm font-semibold uppercase tracking-wide text-black">
                   Keynote spotlight
                 </p>
                 <img
@@ -82,7 +82,7 @@ export default function KeynoteSessions() {
                 <p className="mt-4 text-xl font-semibold text-white">
                   {spotlight.title}
                 </p>
-                <p className="mt-2 text-sky-300">{spotlight.category}</p>
+                <p className="mt-2 text-black">{spotlight.category}</p>
               </div>
             </div>
             <div className="flex shrink-0 items-center gap-3">

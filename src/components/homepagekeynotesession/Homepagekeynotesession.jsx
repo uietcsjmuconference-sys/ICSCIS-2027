@@ -29,7 +29,7 @@ const Homepagekeynotesession = () => {
   return ( 
     <div className="max-w-6xl mx-auto px-4 py-10 text-center flex flex-col items-center">
       {/* Title */}
-      <h1 className="text-3xl font-bold text-gray-800 tracking-wide mb-6">
+      <h1 className="text-3xl font-bold text-black tracking-wide mb-6">
         Keynote Sessions of ICRAECCT
       </h1>
 
