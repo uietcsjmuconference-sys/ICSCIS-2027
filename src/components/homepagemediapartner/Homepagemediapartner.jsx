@@ -11,7 +11,7 @@ const Homepagemediapartner = () => {
   const logos = [img1, img2, img3, img4, img5, img6,img1, img2, img3, img4, img5, img6,img1, img2, img3, img4, img5, img6,img1, img2, img3, img4, img5, img6,img1, img2, img3, img4, img5, img6,img1, img2, img3, img4, img5, img6];
 
   return (
-    <div className="w-full mt-4 py-10 bg-gray-100 flex flex-col items-center overflow-hidden mb-5 rounded-lg shadow-md">
+    <div className="media-partner-marquee w-full mt-4 py-10 bg-gray-100 flex flex-col items-center overflow-hidden mb-5 rounded-lg shadow-md">
 
       {/* Heading */}
       <h1 className="text-3xl font-bold text-center mb-6">
@@ -33,20 +33,6 @@ const Homepagemediapartner = () => {
         </div>
 
       </div>
-
-      {/* CSS Animation */}
-      <style>{`
-        @keyframes marquee {
-          0% { transform: translateX(0); }
-          100% { transform: translateX(-50%); }
-        }
-
-        .animate-marquee {
-          display: inline-flex;
-          animation: marquee 50s linear infinite;
-        }
-      `}</style>
-
     </div>
   );
 };

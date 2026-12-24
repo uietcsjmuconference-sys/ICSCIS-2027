@@ -17,8 +17,8 @@ const contacts = [
 
 const ContactUs = () => {   
   return (
-    <div className="bg-[#f9f9f9] py-12 px-4 md:px-12">
-      <h2 className="text-center text-3xl font-bold text-[#0b2340] mb-8">
+    <div className="bg-gray-50 py-12 px-4 md:px-12">
+      <h2 className="text-center text-3xl font-bold text-third mb-8">
         CONTACT US
       </h2>
 
@@ -34,7 +34,7 @@ const ContactUs = () => {
 
       <div className="overflow-x-auto max-w-4xl mx-auto">
         <table className="w-full border border-gray-300 shadow-lg rounded-lg overflow-hidden">
-          <thead className="bg-[#0b2340] text-white">
+          <thead className="bg-third text-white">
             <tr>
               <th className="py-3 px-4 text-left font-semibold">S. No.</th>
               <th className="py-3 px-4 text-left font-semibold">Name</th>

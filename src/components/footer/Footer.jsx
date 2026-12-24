@@ -14,8 +14,8 @@ import uietimage from "../../assets/uietimage.jpg";
 export default function Footer() {
   return (
     <footer className="w-full relative overflow-hidden mt-[55px] text-white">
-      <div className="max-w-7xl mx-auto bg-yellow-50 shadow-md rounded-2xl p-6 border-l-4 border-yellow-500 my-8">
-        <p className="text-yellow-800 font-medium leading-relaxed">
+      <div className="max-w-7xl mx-auto bg-yellow-50 shadow-md rounded-2xl p-6 border-l-4 border-yellow-500 my-8 text-black">
+        <p className="text-black font-medium leading-relaxed">
           <strong>
             NOTE<span className="text-red-600">**</span> :
           </strong>{" "}
@@ -24,7 +24,7 @@ export default function Footer() {
         <p>** Scopus Indexing subject to the fulfilment of passing quality check by Scopus.</p>
       </div>
 
-      <div class="text-black py-3">
+      <div className="text-black py-3">
         The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was
         provided for free by Microsoft, and they bore all expenses, including costs for Azure cloud services as well as for
         software development and support.
@@ -39,7 +39,7 @@ export default function Footer() {
           className="absolute inset-0 w-full h-full object-cover z-0"
         />
         {/* Overlay */}
-        <div className="relative z-10 w-full bg-[#1B305C]/80 px-8 py-6 flex flex-col justify-between rounded-lg">
+        <div className="relative z-10 w-full bg-third/90 px-8 py-6 flex flex-col justify-between rounded-lg">
           <div className="text-center space-y-2">
             <p className="text-xs md:text-sm">
               Copyright &copy; ICSCIS {new Date().getFullYear()} - All Rights Reserved.

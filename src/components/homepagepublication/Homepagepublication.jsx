@@ -118,7 +118,7 @@ const Homepagepublication = () => {
           )}
 
           {book.publicationStatus && (
-            <p className="text-xs text-green-700 mb-3">
+            <p className="text-xs text-black mb-3">
               {book.publicationStatus}
             </p>
           )}

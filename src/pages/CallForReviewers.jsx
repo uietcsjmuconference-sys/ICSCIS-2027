@@ -2,7 +2,7 @@ export default function CallForReviewers() {
   return (
     <main className="bg-slate-50 px-4 py-16 text-slate-900 sm:px-6 lg:px-8">
       <section className="mx-auto max-w-4xl rounded-3xl bg-white p-8 text-center shadow-lg sm:p-12">
-        <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">
+        <p className="text-sm font-bold uppercase tracking-[0.2em] text-black">
           ICSCIS 2027
         </p>
         <h1 className="mt-3 text-3xl font-bold sm:text-4xl">
@@ -18,7 +18,7 @@ export default function CallForReviewers() {
           href="https://forms.gle/sZcHFBQfVqnPKYcKA"
           target="_blank"
           rel="noreferrer"
-          className="mt-8 inline-flex rounded-lg bg-[#1B305C] px-7 py-3 font-semibold text-white transition hover:bg-sky-800"
+          className="mt-8 inline-flex rounded-lg bg-third px-7 py-3 font-semibold text-white transition hover:bg-sky-800"
         >
           Apply as a Reviewer
         </a>

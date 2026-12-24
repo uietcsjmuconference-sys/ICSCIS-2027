@@ -32,9 +32,9 @@ export default function ConferenceCountdown() {
   ];
 
   return (
-    <section className="bg-[#1B305C] px-3 py-7 text-white sm:px-6 sm:py-9">
+    <section className="conference-countdown px-3 py-7 text-white sm:px-6 sm:py-9">
       <div className="mx-auto max-w-6xl text-center">
-        <div className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wide sm:text-sm">
+        <div className="conference-countdown__timezone inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-semibold tracking-wide sm:text-sm">
           <svg
             aria-hidden="true"
             className="h-4 w-4"
@@ -49,7 +49,7 @@ export default function ConferenceCountdown() {
           IST (ASIA/KOLKATA)
         </div>
 
-        <h2 className="mt-4 text-2xl font-bold sm:text-3xl md:text-4xl">
+        <h2 className="conference-countdown__heading mt-4 text-2xl font-bold sm:text-3xl md:text-4xl">
           The Conference Begins In
         </h2>
 
@@ -57,12 +57,12 @@ export default function ConferenceCountdown() {
           {units.map(([key, label]) => (
             <div
               key={key}
-              className="flex min-h-28 flex-col items-center justify-center rounded-xl border border-white/25 bg-white/10 px-2 py-4 sm:min-h-32"
+              className="conference-countdown__unit flex min-h-28 flex-col items-center justify-center rounded-xl border px-2 py-4 sm:min-h-32"
             >
-              <span className="text-4xl font-bold leading-none sm:text-5xl">
+              <span className="conference-countdown__value text-4xl font-bold leading-none sm:text-5xl">
                 {String(timeLeft[key]).padStart(2, "0")}
               </span>
-              <span className="mt-3 text-xs font-bold tracking-[0.12em] sm:text-sm">
+              <span className="conference-countdown__label mt-3 text-xs font-bold tracking-[0.12em] sm:text-sm">
                 {label}
               </span>
             </div>

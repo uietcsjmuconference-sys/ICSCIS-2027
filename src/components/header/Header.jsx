@@ -20,7 +20,7 @@ const Header = () => {
 
   return (
     <>
-      <header className=" header bg-white text-dark  px-4 pb-0">
+      <header className="site-header header px-4 pb-0">
         <div className="flex justify-center items-center gap-0 flex-wrap   ">
           {logos.map((src, index) => (
             <img
@@ -38,7 +38,7 @@ const Header = () => {
             2<sup>nd</sup> International Conference on Sustainable Computing and Intelligent Systems
 
             <br />
-            <span className="text-[#1B305C]">
+            <span className="text-third">
               {" "}
               (ICSCIS) - 2027 Hybrid Mode
             </span>
@@ -53,7 +53,7 @@ const Header = () => {
             <span className="text-lg">and Communication Technologies</span>
           </h2> */}
 
-            <p className="font-semibold text-purple-700 text-lg">
+            <p className="font-semibold text-black text-lg">
               Organized By:
             </p>
             <ul className="list-none list-inside mt-4 text-gray-700 font-semibold">
@@ -61,18 +61,18 @@ const Header = () => {
             <li>Department of Computer Science & Engineering</li>
             <li>Department of Electronics and Communication Engineering</li> */}
               <li>
-                <span className="text-[#1B305C] font-bold text-xl sm:text-2xl md:text-3xl">
+                <span className="text-black font-bold text-xl sm:text-2xl md:text-3xl">
                   School of Engineering and Technology (UIET)
                 </span>
               </li>
             </ul>
             <div className="text-center px-2 pb-5">
-              <h1 className="text-[#1B305C] font-bold text-xl sm:text-2xl md:text-3xl">
+              <h1 className="text-third font-bold text-xl sm:text-2xl md:text-3xl">
                 Chhatrapati Shahu Ji Maharaj University,<br></br> Kanpur
               </h1>
 
               {/* <div className="mt-4">
-              <span className="bg-[#1B305C] text-white font-semibold px-4 py-2 rounded">
+              <span className="bg-third text-white font-semibold px-4 py-2 rounded">
                 UGC Category - I
               </span>
             </div> */}
@@ -81,7 +81,7 @@ const Header = () => {
               Kanpur, India)
             </p> */}
 
-              <p className="text-[#1B305C] font-medium text-base mt-2">
+              <p className="text-black font-medium text-base mt-2">
                 in association with
               </p>
 
@@ -96,7 +96,7 @@ const Header = () => {
               </h2>
 
               <div className="mt-6 mb-2 flex justify-center items-center gap-4 flex-wrap">
-                <span className="bg-yellow-400 text-black font-bold text-lg px-6 py-3 rounded-md shadow-lg flex items-center gap-3">
+                <span className="site-header__date font-bold text-lg px-6 py-3 rounded-md shadow-lg flex items-center gap-3">
                   <span>16<sup>th</sup> - 17<sup>th</sup> April, 2027 [Tentative]</span>
                   {/* <span className="bg-red-600 text-white text-xs px-2 py-1 rounded-full uppercase tracking-wider font-bold animate-pulse">
                   New Dates
@@ -114,7 +114,7 @@ const Header = () => {
             </div> */}
 
               {/* <div className="text-center overflow-hidden">
-              <span className="inline-block mt-4 px-4 py-2  text-[#61B33B] font-bold text-lg rounded-lg animate-marqueeText ">
+              <span className="inline-block mt-4 px-4 py-2 text-secondary font-bold text-lg rounded-lg animate-marqueeText">
                 Online Presentation Allowed!!
               </span>
             </div> */}

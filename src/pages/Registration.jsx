@@ -99,7 +99,7 @@ const Registration = () => {
                   LATE-BIRD-REGISTRATION HARD DEADLINE (By 14th April 2026 5:00pm sharp)
                 </th>
               </tr>
-              <tr className="bg-gray-200 text-third">
+              <tr className="bg-gray-200 text-black">
                 <th className=""></th>
                 <th className="px-2 py-3 border border-gray-300">Offline</th>
                 <th className="px-2 py-3 border border-gray-300">Online</th>
@@ -196,7 +196,7 @@ const Registration = () => {
         </div>
 
         {/* Payment Link */}
-        <div className="max-w-sm mx-auto bg-gray-100 border-4 border-third p-6 rounded-lg text-dark mt-10">
+        <div className="max-w-sm mx-auto bg-gray-100 border-4 border-third p-6 rounded-lg text-black mt-10">
           <a
             href="https://p.ppsl.io/PYTMPS/e4Daqk"
             className="px-6 py-2 bg-third text-white font-semibold rounded-lg inline-block"

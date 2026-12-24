@@ -11,7 +11,7 @@ const Dropdown = ({ name, items }) => {
           {name}
           <ChevronDownIcon
             aria-hidden="true"
-            className="-mr-1 h-5 w-5 text-white-400"
+            className="-mr-1 h-5 w-5 text-white/70"
           />
         </MenuButton>
       </div>

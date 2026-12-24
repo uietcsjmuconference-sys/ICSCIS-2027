@@ -16,7 +16,7 @@ export default function KeynoteSessions2025() {
   return (
     <main className="bg-slate-50 text-slate-900">
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl bg-[#0b1735] p-6 text-center text-white shadow-xl sm:p-10">
+        <div className="keynote-session-banner overflow-hidden rounded-3xl p-6 text-center text-white shadow-xl sm:p-10">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
             ICRAECCT 2025 - Keynote Series
           </p>

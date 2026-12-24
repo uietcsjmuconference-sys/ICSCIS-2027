@@ -14,7 +14,7 @@ const PublicationContent = () => {
   return (
     <section className="mx-auto max-w-5xl">
       <header className="mb-8 text-center">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-blue-700">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-black">
           ICSCIS 2027
         </p>
         <h1 className="text-3xl font-bold tracking-tight text-blue-950 sm:text-4xl">
@@ -32,7 +32,7 @@ const PublicationContent = () => {
             <li key={index} className="flex gap-3 leading-7 text-gray-700">
               <span
                 aria-hidden="true"
-                className="flex-shrink-0 font-semibold text-blue-900"
+                className="flex-shrink-0 font-semibold text-black"
               >
                 {index + 1})
               </span>

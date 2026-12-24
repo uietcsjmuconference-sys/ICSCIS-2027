@@ -16,7 +16,7 @@ const Indexing = () => {
 
         {/* marquee text */}
         <div className="overflow-hidden whitespace-nowrap mb-6">
-          <marquee className="text-[18px] text-[#885f22] font-semibold">
+          <marquee className="text-[18px] text-primary font-semibold">
             All accepted papers will be published in Scopus Indexed Proceedings, Scopus Indexed Edited Books and Scopus Indexed Journals.
           </marquee>
         </div>

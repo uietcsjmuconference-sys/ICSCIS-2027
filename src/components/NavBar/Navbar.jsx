@@ -52,7 +52,7 @@ export default function NavBar() {
   };
 
   return (
-    <nav className="sticky top-0 z-50 bg-[#1B305C] text-[#FEFBFB] font-bold text-sm tracking-wide">
+    <nav className="site-navbar sticky top-0 z-50 text-white font-bold text-sm tracking-wide">
       <div className="max-w-screen-2xl mx-auto px-4">
         {/* Mobile menu button */}
         <div className="lg:hidden flex justify-between items-center py-4">
@@ -70,7 +70,7 @@ export default function NavBar() {
           {menuItems.map((item, index) => (
             <div key={index} className="relative group cursor-pointer">
               {/* Menu item */}
-              <div className="flex items-center gap-1 hover:text-yellow-300">
+              <div className="site-navbar__item flex items-center gap-1">
                 {/* <Link to={item.href}>{item.label}</Link> */}
                 <Link to={item.href} className="relative inline-block">
 
@@ -100,12 +100,12 @@ export default function NavBar() {
 
               {/* Desktop dropdown */}
               {item.hasDropdown && (
-                <div className="absolute left-0 top-full mt-0 hidden group-hover:flex flex-col bg-[#1B305C] text-white rounded shadow-lg z-50 min-w-[200px]">
+                <div className="site-navbar__dropdown absolute left-0 top-full mt-0 hidden group-hover:flex flex-col text-white rounded shadow-lg z-50 min-w-[200px]">
                   {item.subItems.map((subItem, subIndex) => (
                     <Link
                       key={subIndex}
                       to={subItem.href}
-                      className="px-4 py-2 text-sm hover:text-yellow-300"
+                      className="site-navbar__dropdown-link px-4 py-2 text-sm"
                     >
                       {subItem.label}
                     </Link>
@@ -122,7 +122,7 @@ export default function NavBar() {
             {menuItems.map((item, index) => (
               <div key={index} className="border-b border-white/30 pb-2">
                 <div
-                  className="flex items-center justify-between text-white hover:text-yellow-300"
+                  className="site-navbar__mobile-item flex items-center justify-between text-white"
                   onClick={() =>
                     item.hasDropdown
                       ? toggleDropdown(index)
@@ -171,7 +171,7 @@ export default function NavBar() {
                         key={subIndex}
                         to={subItem.href}
                         onClick={() => setMenuOpen(false)}
-                        className="block text-sm text-white hover:text-yellow-300"
+                        className="site-navbar__dropdown-link block text-sm text-white"
                       >
                         {subItem.label}
                       </Link>

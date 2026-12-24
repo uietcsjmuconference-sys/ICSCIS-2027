@@ -51,7 +51,7 @@ export default function KeynoteSessions() {
   return (
     <main className="bg-slate-50 text-slate-900">
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl bg-[#0b1735] p-6 text-center text-white shadow-xl sm:p-10">
+        <div className="keynote-session-banner overflow-hidden rounded-3xl p-6 text-center text-white shadow-xl sm:p-10">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-300">
             ICSCIS 2026 - Keynote Series
           </p>
@@ -111,7 +111,7 @@ export default function KeynoteSessions() {
 
         {/* <div className="mt-14">
           <div className="mb-6 text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-black">
               Global experts
             </p>
             <h2 className="mt-2 text-3xl font-bold">All keynote speakers</h2>
@@ -128,7 +128,7 @@ export default function KeynoteSessions() {
                   loading="lazy"
                   className="mx-auto h-24 w-24 rounded-full border-4 border-sky-50 object-cover"
                 />
-                <p className="mt-4 text-xs font-bold uppercase tracking-wide text-sky-700">
+                <p className="mt-4 text-xs font-bold uppercase tracking-wide text-black">
                   {session.category}
                 </p>
                 <h3 className="mt-2 text-xl font-bold">{session.name}</h3>
@@ -147,7 +147,7 @@ export default function KeynoteSessions() {
 
         <section className="mt-14 rounded-2xl border border-slate-200 bg-white  shadow-sm sm:p-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-sky-700">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-black">
               ICSCIS 2026 - Keynote Sessions
             </p>
             <h2 className="mt-2 text-3xl font-bold">Insights from Global Experts</h2>

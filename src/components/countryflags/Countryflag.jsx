@@ -61,7 +61,7 @@ const CountryFlags = () => {
               alt={country.name}
               className="w-16 h-16 object-cover rounded-full shadow-md group-hover:scale-110 transition-transform duration-200"
             />
-            <span className="mt-2 text-sm font-medium text-green-900">{country.name}</span>
+            <span className="mt-2 text-sm font-medium text-black">{country.name}</span>
           </a>
         ))}
       </div>

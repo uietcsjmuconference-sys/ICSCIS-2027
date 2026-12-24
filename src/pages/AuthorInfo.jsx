@@ -75,7 +75,7 @@ const AuthorInfo = () => {
           authors must include the following declaration before the Reference
           section:
         </p>
-        <blockquote className="border-l-4 border-blue-500 pl-4 italic text-blue-600 mt-4">
+        <blockquote className="border-l-4 border-blue-500 pl-4 italic text-black mt-4">
           “We have obtained permission from competent authorities to use the
           images/data presented in this paper. In the event of any dispute, we
           accept full responsibility.”

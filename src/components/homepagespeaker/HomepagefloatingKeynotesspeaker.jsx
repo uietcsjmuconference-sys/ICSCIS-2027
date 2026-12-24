@@ -263,7 +263,7 @@ const data = [
 
 const HomepagefloatingKeynotesspeaker = () => {
     return (
-        <div className="w-full mt-4 py-10 bg-gray-100 flex flex-col items-center   mb-5 rounded-lg shadow-md">
+        <div className="floating-speakers w-full mt-4 py-10 bg-gray-100 flex flex-col items-center   mb-5 rounded-lg shadow-md">
 
             {/* Heading */}
             <h1 className="text-3xl font-bold text-center mb-6">
@@ -314,31 +314,6 @@ const HomepagefloatingKeynotesspeaker = () => {
                 </div>
 
             </div>
-
-            {/* Updated Animation Logic */}
-            <style>{`
-  @keyframes marquee {
-    0% { transform: translateX(0); }
-    /* This moves the track exactly half-way (the length of the original 'data' array) */
-    100% { transform: translateX(-50%); } 
-  }
-
-  .animate-marquee {
-    display: flex;
-    /* 20s is VERY fast for 30+ cards. I suggest 60s-100s for readability */
-    animation: marquee 100s linear infinite;
-  }
-
-  /* Essential: Keep the track from shrinking */
-  .animate-marquee {
-    width: max-content;
-  }
-
-  /* Optional: Pause on hover so people can actually read the names */
-  .animate-marquee:hover {
-    animation-play-state: paused;
-  }
-`}</style>
 
         </div>
     );
