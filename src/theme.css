@@ -230,7 +230,9 @@ button:focus-visible {
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: rgb(var(--theme-ink-rgb) / 35%);
+  background: rgb(0 0 0 / 12%);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
 }
 
 .poster-modal__content {
