@@ -164,7 +164,7 @@ const Home = () => {
           {/* <HomepageKeynotespeaker /> */}
           <Homepageimg2026 />
           <KeynoteSessions />
-          <Home_page_publication2026 />
+          {/* <Home_page_publication2026 /> */}
           <CountryFlags2026 />
 
           <Homepageimg />

@@ -29,13 +29,13 @@ const Homepagekeynotesession = () => {
   return ( 
     <div className="max-w-6xl mx-auto px-4 py-10 text-center flex flex-col items-center">
       {/* Title */}
-      <h1 className="text-3xl font-bold text-black tracking-wide mb-6">
+      <h1 className="text-3xl font-bold text-[#457A4C] tracking-wide mb-6">
         Keynote Sessions of ICRAECCT
       </h1>
 
       {/* Year Buttons */}
       <div className="flex justify-center gap-4 mb-8">
-        <button className="px-6 py-2 rounded-full bg-blue-600 text-white font-semibold">
+        <button className="px-6 py-2 rounded-full bg-[#64B37C] text-white font-semibold">
           2025
         </button>
       </div>
