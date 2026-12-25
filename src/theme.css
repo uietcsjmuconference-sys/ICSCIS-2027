@@ -160,7 +160,7 @@ button:focus-visible {
 }
 
 .keynote-session-banner {
-  background: #64b37c;
+  background: #fff;
 }
 
 .conference-countdown {
@@ -408,7 +408,7 @@ button:focus-visible {
 
 .home-page__carousel > div {
   margin-top: 0;
-  background: var(--theme-navbar);
+  background: #fff;
   border: 1px solid rgb(255 255 255 / 85%);
   border-radius: 1.5rem;
   box-shadow: 0 1.25rem 3rem rgb(var(--theme-ink-rgb) / 14%);
